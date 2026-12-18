@@ -1,0 +1,39 @@
+{
+  "fields": 4,
+  "accuracy": {
+    "baseline": 0.75,
+    "candidate": 0.75
+  },
+  "failures": [
+    {
+      "case": 0,
+      "field": "due",
+      "regression": false,
+      "outputs": {
+        "baseline": {
+          "id": "INV-72",
+          "due": "920.00"
+        },
+        "candidate": {
+          "id": "INV-72",
+          "due": "720.00"
+        }
+      }
+    },
+    {
+      "case": 1,
+      "field": "id",
+      "regression": true,
+      "outputs": {
+        "baseline": {
+          "id": "A18",
+          "due": "0.00"
+        },
+        "candidate": {
+          "id": "18",
+          "due": "0.00"
+        }
+      }
+    }
+  ]
+}

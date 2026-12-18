@@ -1,0 +1,69 @@
+{
+  "fields": 4,
+  "accuracy": {
+    "baseline": 0.0,
+    "candidate": 1.0
+  },
+  "failures": [
+    {
+      "case": 0,
+      "field": "id",
+      "regression": false,
+      "outputs": {
+        "baseline": {
+          "invoice_id": "INV-72",
+          "due": "AED 920.00"
+        },
+        "candidate": {
+          "id": "INV-72",
+          "due": "720.00"
+        }
+      }
+    },
+    {
+      "case": 0,
+      "field": "due",
+      "regression": false,
+      "outputs": {
+        "baseline": {
+          "invoice_id": "INV-72",
+          "due": "AED 920.00"
+        },
+        "candidate": {
+          "id": "INV-72",
+          "due": "720.00"
+        }
+      }
+    },
+    {
+      "case": 1,
+      "field": "id",
+      "regression": false,
+      "outputs": {
+        "baseline": {
+          "invoice_id": "A18",
+          "due": "Nothing outstanding"
+        },
+        "candidate": {
+          "id": "A18",
+          "due": "0.00"
+        }
+      }
+    },
+    {
+      "case": 1,
+      "field": "due",
+      "regression": false,
+      "outputs": {
+        "baseline": {
+          "invoice_id": "A18",
+          "due": "Nothing outstanding"
+        },
+        "candidate": {
+          "id": "A18",
+          "due": "0.00"
+        }
+      }
+    }
+  ]
+}

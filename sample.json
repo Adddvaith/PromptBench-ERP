@@ -1,0 +1,32 @@
+[
+  {
+    "text": "INV-72 | AED 920.00 | Paid 200 | Balance 720.00",
+    "gold": {
+      "id": "INV-72",
+      "due": "720.00"
+    },
+    "baseline": {
+      "id": "INV-72",
+      "due": "920.00"
+    },
+    "candidate": {
+      "id": "INV-72",
+      "due": "720.00"
+    }
+  },
+  {
+    "text": "Ref A18. Nothing outstanding. Total USD 31.",
+    "gold": {
+      "id": "A18",
+      "due": "0.00"
+    },
+    "baseline": {
+      "id": "A18",
+      "due": "0.00"
+    },
+    "candidate": {
+      "id": "18",
+      "due": "0.00"
+    }
+  }
+]
